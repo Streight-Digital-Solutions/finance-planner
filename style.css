@@ -81,7 +81,7 @@ form{
         display:block;
     }
     form{
-        display:none;
+        /* display:none; */
         width: 95%;
         align-items: center;
         justify-content: center;
