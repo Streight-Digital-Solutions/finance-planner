@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --main-color:#249eb39d;
+    --drop-shadow:#13ecec;
+    --secondary-color:#04252b;
+    --font-color:#ffffff;
+    --main-font: 'Arial', sans-serif;
+
+    --mobile-margin:4vw;
+    --desktop-margin:2vw;
+
+}
+
+body,html{
+    background: #09033f;
+}
+
+section{
+    height:90%;
+    display:flex;
+}
+
+h1{
+    background: var(--main-color);
+    padding:2vw 0vw 2vw 2vw;
+    color:var(--font-color);
+    filter:drop-shadow(0 0 1rem var(--drop-shadow));
+    font-family: var(--main-font);
+    text-align: center;
+}
+
+form{
+    font-family: var(--main-font);
+    background: var(--main-color);
+    height:fit-content;
+    width:fit-content;
+    padding:2vw;
+    margin:2vw;
+    filter:drop-shadow(0 0 1rem var(--drop-shadow));
+    color:var(--font-color);
+    border-radius: 3vw;
+    input{
+        font-family: var(--main-font);
+        height:2vh;
+        margin: 0.2vw;
+        background: var(--secondary-color);
+        color: var(--font-color);
+    }
+}
+
+.chart-canvas{
+    font-family: var(--main-font);
+    margin:2vw auto;
+    width: 35%;
+    background: var(--main-color);
+    border-radius: 2vw;
+    filter:drop-shadow(0 0 1rem var(--drop-shadow));
+    #myChart{
+        font-family: var(--main-font);
+        color:var(--font-color);
+    }
+}
+
+.submit{
+    font-family: var(--main-font);
+    margin: 0vw auto;
+    align-items: center;
+    height:1vw;
+    width: auto;
+}
+
+@media screen and (max-width: 600px) {
+   *{
+        max-width: 600px;
+    }
+    section{
+        display:block;
+    }
+    form{
+        display:none;
+        width: 95%;
+        align-items: center;
+        justify-content: center;
+        margin:var(--mobile-margin) auto;
+        input{
+            height:4vh;
+            width:90%;
+            display: block;
+            text-align: center;
+            margin:0vw auto;
+
+        }
+    }
+    .chart-canvas{
+        margin: var(--mobile-margin) auto;
+        width: 95%;
+        
+    }
+}

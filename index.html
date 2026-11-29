@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8">
+        <!-- Meta-Tag for the page title -->
+        <title>Streight Digital Solutions</title>
+
+        <!-- META  -->
+        <meta charset='UTF-8'>
+        <meta name="description" content="Streight Digital Solutions offers website design for all small businesses looking to freshen their online presense"/>
+        <meta name="google-site-verification" content="4HdGFrnTLafXFRQ3cnuSoiTkL1_NfDCdos7FNsLRY7A"/>
+        <meta name="robots" content="index, follow"/>
+        <meta name="author" content="Streight Digital Solutions"/>
+        <meta property="og:description" content="Streight Digital Solutions offers website design for all small businesses looking to freshen their online presense."/>
+        <meta property="og:url" content="https://whatsapp.com"/>
+        <meta property="og:image" href="/assets/images/favicon.png"/>
+        <meta http-equiv="cache-control" content="no-cache">
+        <meta http-equiv='expires' content='0'/>
+        <meta http-equiv='pragma' content='no-cache'/>
+        <meta name="facebook-domain-verification" content="9xsistsqj34fboxcjx7bvpeevowb88"/>
+
+        <!-- LINKS  -->
+        <link rel="icon" type="image/png" href="/assets/images/favicon.png"/>
+        <link rel="stylesheet" href="style.css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+        <link href="https://fonts.googleapis.com/css?family=Orbitron|Oxanium" rel="stylesheet"/>
+        <link rel="canonical" href="https://www.streightdigital.ca/"/>
+    </head>
+    <body>
+        <h1>Costs Calculator</h1>
+        <section>
+            <form id="form">
+                <h2>Colors:</h2>
+                <br>
+                <label>Income Background Color:</label>
+                <input class="form-control" type="color" id="income-color" value="#524948" onchange="updateChart();"></input><br>
+                <label>Groceries Background Color:</label>
+                <input class="form-control" type="color" id="groceries-color" value="#57467B" onchange="updateChart();"></input><br>
+                <label>Internet Background Color:</label>
+                <input class="form-control" type="color" id="internet-color" value="#7CB4B8" onchange="updateChart();"></input><br>
+                <label>Hydro Background Color:</label>
+                <input class="form-control" type="color" id="hydro-color" value="#70F8BA" onchange="updateChart();"></input><br>
+                <label>Rent Background Color:</label>
+                <input class="form-control" type="color" id="rent-color" value="#CAFE48" onchange="updateChart();"></input><br>                
+                <br>
+                <h2>Amounts:</h2>
+                <br>
+                <label>How much did you make this month?</label>
+                <input class="form-control" id="income" type="number" value="1" onchange="updateChart();"></input><br>
+                <label>How much did you spend on Groceries?</label>
+                <input class="form-control" id="groceries" type="number" value="1" onchange="updateChart();"></input><br>
+                <label>How much did you spend on Internet?</label>
+                <input class="form-control" id="internet" type="number" value="1" onchange="updateChart();"></input><br>
+                <label>How much did you spend on Hydro?</label>
+                <input class="form-control" id="hydro" type="number" value="1" onchange="updateChart();"></input><br>
+                <label>How much did you spend on Rent?</label>
+                <input class="form-control" id="rent" type="number" value="1" onchange="updateChart();"></input>
+        
+            </form>
+           <div class="chart-canvas"><canvas id="myChart"></canvas></div>
+            
+          
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js" type="text/javascript"></script>
+        
+        
+    </body>
+</html>
