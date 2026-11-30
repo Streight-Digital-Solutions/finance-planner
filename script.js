@@ -55,20 +55,27 @@ function calcCost(){
     // CONVERT DISTANCE FROM KM TO MILES
     const engine = document.getElementById('engine').value;
     const distance = document.getElementById('distance').value;
-    const answer1 = document.getElementById('answer1');
     const answer2 = document.getElementById('answer2');
     const answer3 = document.getElementById('answer3');
     const distanceMiles = ((distance) / 1.60934).toFixed(2);
-    answer1.innerHTML = `<ul><li>Distance = <b>${distance}</b> km (${distanceMiles} Miles)</li><li>Engine is <b>${engine}</b></li></ul>`;
 
     if(engine == "3.6L V6"){
         //GAS MILEAGE OF DODGE
         const gasMilegeDodge = 20; // 20 MPG
         //HOW MANY LITRES USED
-        const litersDodge = ((distanceMiles/gasMilegeDodge) / 3.78541).toFixed(2);
+        const gallons = (distanceMiles/gasMilegeDodge).toFixed(2);
+        const litersDodge = ((gallons) * 3.78541).toFixed(2);
         //COST OF TRIP
         const costDodge = (litersDodge * 1.64).toFixed(2);
-        answer2.innerHTML = `<ul><li>${litersDodge}L of fuel</li><li>Cost = $${costDodge} with current gas price at $1.64/L</li>`;
+        answer2.innerHTML = `
+                            <ul>
+                                <li>Distance = <b>${distance}</b> km (${distanceMiles} Miles)</li>
+                                <li>Engine is <b>${engine}</b></li>
+                                <li>20 MPG / ${distanceMiles} Miles = ${gallons} Gal</li>
+                                <li>${gallons} Gal * 3.78541L/Gal = ${litersDodge} L</li>
+                                <li>Cost = $${costDodge} with current gas price at $1.64/L</li>
+                            </ul>
+                            `;
         answer3.innerHTML = `<h3>$${costDodge}</h3>`;
         return answer2.innerHTML;
         return answer3.innerHTML;
@@ -77,10 +84,19 @@ function calcCost(){
         //GAS MILEAGE OF TOYOTA
         const gasMilageToyota = 18; // 18 MPG
         //HOW MANY LITRES USED
-        const litersToyota = ((distanceMiles/gasMilageToyota) / 3.78541).toFixed(2);
+        const gallons = (distanceMiles/gasMilageToyota).toFixed(2);
+        const litersToyota = ((gallons) * 3.78541).toFixed(2);
         //COST OF TRIP
         const costToyota = (litersToyota * 1.64).toFixed(2);
-        answer2.innerHTML = `<h2>You burt ${litersToyota}L of fuel so the cost is $${costToyota} at a current gas price of $1.64 per liter</h2>`;
+        answer2.innerHTML = `
+                            <ul>
+                                <li>Distance = <b>${distance}</b> km (${distanceMiles} Miles)</li>
+                                <li>Engine is <b>${engine}</b></li>
+                                <li>20 MPG / ${distanceMiles} Miles = ${gallons} Gal</li>
+                                <li>${gallons} Gal * 3.78541L/Gal = ${litersToyota} L</li>
+                                <li>Cost = $${costToyota} with current gas price at $1.64/L</li>
+                            </ul>
+                            `;
         answer3.innerHTML = `<h3>$${costToyota}</h3>`;
         return answer2.innerHTML;
         return answer3.innerHTML;
