@@ -1,3 +1,5 @@
+
+
 // ALL COLORS ENTERED
 const incomeColor = document.getElementById('income-color');
 const groceriesColor = document.getElementById('groceries-color');
@@ -48,4 +50,3 @@ function updateChart(){
     ctx.data.datasets[0].backgroundColor = [incomeColor.value, groceriesColor.value, internetColor.value, hydroColor.value, rentColor.value];
     ctx.update();
 }
-

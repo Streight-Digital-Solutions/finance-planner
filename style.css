@@ -20,6 +20,7 @@ body,html{
 }
 
 section{
+    background:var(--main-color);
     height:90%;
     display:flex;
 }
@@ -72,10 +73,32 @@ form{
     height:1vw;
     width: auto;
 }
+#map{
+    margin:0 auto;
+    height:500px;
+    width:500px;
+    border-radius:5vw;
+    .leaflet-control-zoom-out{
+        background: var(--main-color);
+        &:hover{
+           background: var(--secondary-color); 
+        }
+    }
+    .leaflet-control-zoom-in{
+        background: var(--main-color);
+        &:hover{
+           background: var(--secondary-color); 
+        }
+    }
+    
+}
 
 @media screen and (max-width: 600px) {
    *{
         max-width: 600px;
+    }
+    #map{
+        width:95%;
     }
     section{
         display:block;
