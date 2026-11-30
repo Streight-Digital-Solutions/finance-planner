@@ -62,7 +62,9 @@
             </form>
             <div class="chart-canvas"><canvas id="myChart"></canvas></div>\
         </section>
+        <h1>Map</h1>
         <section>
+            
             <div id="map"></div>
             <script type="module">
                 import {LeafletMap, TileLayer} from 'leaflet';
@@ -71,7 +73,74 @@
                     maxZoom: 19,
                     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
                 }).addTo(map);
+                new Marker([49.25167, -124.80366]).addTo(map);
             </script>
+        </section>
+        <h1>Gas Calculator</h1>
+        <section>
+            
+            <form class="vehicle-form">
+                <h2>Vehicle Details:</h2>
+                <label>Year:</label>
+                <select id="year">
+                    <option value=""></option>
+                    <option value="2000">2000</option>
+                    <option value="2001">2001</option>
+                    <option value="2002">2002</option>
+                    <option value="2003">2003</option>
+                    <option value="2004">2004</option>
+                    <option value="2005">2005</option>
+                    <option value="2006">2006</option>
+                    <option value="2007">2007</option>
+                    <option value="2008">2008</option>
+                    <option value="2009">2009</option>
+                    <option value="2010">2010</option>
+                    <option value="2011">2011</option>
+                    <option value="2012">2012</option>
+                    <option value="2013">2013</option>
+                    <option value="2014">2014</option>
+                    <option value="2015">2015</option>
+                    <option value="2016">2016</option>
+                    <option value="2017">2017</option>
+                    <option value="2018">2018</option>
+                    <option value="2019">2019</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2024</option>
+                    <option value="2026">2026</option>
+                </select><br>
+                <label>Make:</label>
+                <select id="make">
+                    <option value=""></option>
+                    <option value="Dodge">Dodge</option>
+                    <option value="Toyota">Toyota</option>
+                </select><br>
+                <label>Model:</label>
+                <select id="year">
+                    <option value=""></option>
+                    <option value="Grand Caravan">Grand Caravan</option>
+                    <option value="Tacoma">Tacoma</option>
+                </select><br>
+                <label>Engine:</label>
+                <select id="engine" onchange="calcCost();">
+                    <option value=""></option>
+                    <option value="3.6L V6">3.6L V6</option>
+                    <option value="4.0L V6">4.0L V6</option>
+                </select><br>
+                <label>Distance (km):</label>
+                <input type="number" id="distance" onchange="calcCost();"></input>
+            </form>
+            <div class="output1">
+                <h2>Summary:</h2><div id="answer1"></div>
+                <h2>Output:</h2><div id="answer2"></div>
+            </div>
+            <div class="output2">
+                <h4>Total:</h4><div id="answer3"></div>
+            </div>
+
         </section>
 
         <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
